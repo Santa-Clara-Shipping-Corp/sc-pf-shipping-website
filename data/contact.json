@@ -10,17 +10,53 @@
     "emailPenafrancia": "penafranciashipcorp@gmail.com"
   },
   "ports": [
-    { "name": "Jubasan Port", "phone": "(+63)917-580-1824" },
-    { "name": "Matnog Port", "phone": "(+63)917-580-1823" },
-    { "name": "Liloan Port", "phone": "" },
-    { "name": "Lipata Port", "phone": "(+63)950-866-5734" },
-    { "name": "Pioduran Port", "phone": "(+63)917-528-2028" },
-    { "name": "Masbate Port", "phone": "(+63)917-557-5545" },
-    { "name": "Tabaco Port", "phone": "(+63)917-580-2356" },
-    { "name": "Virac Port", "phone": "(+63)930-481-5943" },
-    { "name": "Hilongos Port", "phone": "(+63)917-164-9569" },
-    { "name": "Ubay Port", "phone": "(+63)906-192-4420" },
-    { "name": "Maasin Port", "phone": "(+63)917-164-9536" },
-    { "name": "Palompon Port", "phone": "(+63)917-308-3714" }
+    {
+      "name": "Calubian Port",
+      "phone": "(+63)961-714-6076 | (+63)955-953-4468"
+    },
+    {
+      "name": "Hilongos Port",
+      "phone": "(+63)917-164-9569 | (+63)997-993-7938"
+    },
+    {
+      "name": "Jubasan Port",
+      "phone": "(+63)917-580-1824 | (+63)931-783-2009"
+    },
+    {
+      "name": "Lipata Port",
+      "phone": "(+63)917-164-9536"
+    },
+    {
+      "name": "Maasin Port",
+      "phone": "(+63)917-164-9536"
+    },
+    {
+      "name": "Matnog Port",
+      "phone": "(+63)917-580-1823 | (+63)965-988-5363"
+    },
+    {
+      "name": "Masbate Port",
+      "phone": "(+63)917-557-5545 | (+63)919-605-7957"
+    },
+    {
+      "name": "Palompon Port",
+      "phone": "(+63)917-308-3714 | (+63)917-308-3710"
+    },
+    {
+      "name": "Pioduran Port",
+      "phone": "(+63)917-528-2028 | (+63)909-764-9277"
+    },
+    {
+      "name": "Tabaco Port",
+      "phone": "(+63)917-580-2356 | (+63)0935-179-6824 | (+63)970-116-7290"
+    },
+    {
+      "name": "Ubay Port",
+      "phone": "(+63)906-192-4420 | (+63)975-454-0299"
+    },
+    {
+      "name": "Virac Port",
+      "phone": "(+63)930-481-5943"
+    }
   ]
 }
